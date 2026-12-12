@@ -23,7 +23,6 @@ public class NetpixelmodModSounds {
 	public static final DeferredHolder<SoundEvent, SoundEvent> BG2 = REGISTRY.register("bg2", () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("netpixelmod", "bg2")));
 	public static final DeferredHolder<SoundEvent, SoundEvent> BG3 = REGISTRY.register("bg3", () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("netpixelmod", "bg3")));
 	public static final DeferredHolder<SoundEvent, SoundEvent> RAINTACO_EXTREME = REGISTRY.register("raintaco_extreme", () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("netpixelmod", "raintaco_extreme")));
-	public static final DeferredHolder<SoundEvent, SoundEvent> DESPH_EXTREME = REGISTRY.register("desph_extreme", () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("netpixelmod", "desph_extreme")));
 	public static final DeferredHolder<SoundEvent, SoundEvent> TACOBOT_EXTREME = REGISTRY.register("tacobot_extreme", () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("netpixelmod", "tacobot_extreme")));
 	public static final DeferredHolder<SoundEvent, SoundEvent> BGL1 = REGISTRY.register("bgl1", () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("netpixelmod", "bgl1")));
 	public static final DeferredHolder<SoundEvent, SoundEvent> BGL1_EXTREME = REGISTRY.register("bgl1_extreme", () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("netpixelmod", "bgl1_extreme")));
@@ -38,4 +37,5 @@ public class NetpixelmodModSounds {
 	public static final DeferredHolder<SoundEvent, SoundEvent> BG1_EXTREME = REGISTRY.register("bg1_extreme", () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("netpixelmod", "bg1_extreme")));
 	public static final DeferredHolder<SoundEvent, SoundEvent> BG2_EXTREME = REGISTRY.register("bg2_extreme", () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("netpixelmod", "bg2_extreme")));
 	public static final DeferredHolder<SoundEvent, SoundEvent> BG3_EXTREME = REGISTRY.register("bg3_extreme", () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("netpixelmod", "bg3_extreme")));
+	public static final DeferredHolder<SoundEvent, SoundEvent> DESPH_EXTREME = REGISTRY.register("desph_extreme", () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("netpixelmod", "desph_extreme")));
 }

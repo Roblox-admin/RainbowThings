@@ -407,30 +407,6 @@
       "subtitle": ""
     },
     {
-      "name": "recroom",
-      "files": [
-        "output"
-      ],
-      "category": "master",
-      "subtitle": ""
-    },
-    {
-      "name": "bgl",
-      "files": [
-        "loading"
-      ],
-      "category": "master",
-      "subtitle": ""
-    },
-    {
-      "name": "bgl_extreme",
-      "files": [
-        "loading_extreme"
-      ],
-      "category": "master",
-      "subtitle": ""
-    },
-    {
       "name": "raintaco_extreme",
       "files": [
         "rainingtacos_extreme"
@@ -442,6 +418,118 @@
       "name": "desph_extreme",
       "files": [
         "fizika-razrushieniia_sxtreme"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "tacobot_extreme",
+      "files": [
+        "tacobot-3000_extreme"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "bgl1",
+      "files": [
+        "loading"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "bgl1_extreme",
+      "files": [
+        "loading_extreme"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "bgl2",
+      "files": [
+        "loading_2"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "bgl2_extreme",
+      "files": [
+        "loading_2_extreme"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "bgl3",
+      "files": [
+        "loading_3"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "bgl3_extreme",
+      "files": [
+        "loading_3_extreme"
+      ],
+      "category": "neutral",
+      "subtitle": ""
+    },
+    {
+      "name": "recroom",
+      "files": [
+        "recroom"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "idk_extreme",
+      "files": [
+        "khz-chto_extreme.ogg"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "recroom_extreme",
+      "files": [
+        "recroom_extreme"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "sal_extreme",
+      "files": [
+        "sunshine-and-laughter_extreme"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "bg1_extreme",
+      "files": [
+        "1_extreme"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "bg2_extreme",
+      "files": [
+        "2_extreme"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "bg3_extreme",
+      "files": [
+        "3_extreme"
       ],
       "category": "master",
       "subtitle": ""
@@ -516,7 +604,20 @@
       "subtitles.bgl": "",
       "subtitles.bgl_extreme": "",
       "subtitles.raintaco_extreme": "",
-      "subtitles.desph_extreme": ""
+      "subtitles.desph_extreme": "",
+      "subtitles.tacobot_extreme": "",
+      "subtitles.bgl1": "",
+      "subtitles.bgl1_extreme": "",
+      "subtitles.bgl2": "",
+      "subtitles.bgl2_extreme": "",
+      "subtitles.bgl3": "",
+      "subtitles.bgl3_extreme": "",
+      "subtitles.idk_extreme": "",
+      "subtitles.recroom_extreme": "",
+      "subtitles.sal_extreme": "",
+      "subtitles.bg1_extreme": "",
+      "subtitles.bg2_extreme": "",
+      "subtitles.bg3_extreme": ""
     }
   },
   "metadata": {
@@ -540,7 +641,7 @@
   "workspaceSettings": {
     "modid": "netpixelmod",
     "modName": "PlumePix Mod Pro",
-    "version": "2.0.3",
+    "version": "2.0.5",
     "description": "Этот мод много чего добавляет.",
     "author": "про супер игрок",
     "websiteURL": "https://github.com/Roblox-admin/RainbowThings",

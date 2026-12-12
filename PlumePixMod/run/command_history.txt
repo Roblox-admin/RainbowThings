@@ -5,8 +5,6 @@
 /stopsound @a
 /playsound netpixelmod:bgl_extreme master @a ~ ~ ~ 1 1 0
 /stopsound @a
-/playsound netpixelmod:bgl_extreme master @a ~ ~ ~ 1 1 0
-/stopsound @a
 /playsound
 /stopsound @a
 /playsound
@@ -47,4 +45,6 @@
 /playsound netpixelmod:sal_extreme
 /stopsound @a
 /playsound netpixelmod:tacobot_extreme
+/stopsound @a
+/playsound netpixelmod:desph_extreme
 /stopsound @a

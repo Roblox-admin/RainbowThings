@@ -415,14 +415,6 @@
       "subtitle": ""
     },
     {
-      "name": "desph_extreme",
-      "files": [
-        "fizika-razrushieniia_sxtreme"
-      ],
-      "category": "master",
-      "subtitle": ""
-    },
-    {
       "name": "tacobot_extreme",
       "files": [
         "tacobot-3000_extreme"
@@ -530,6 +522,14 @@
       "name": "bg3_extreme",
       "files": [
         "3_extreme"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "desph_extreme",
+      "files": [
+        "fizika-razrushieniia_extreme"
       ],
       "category": "master",
       "subtitle": ""

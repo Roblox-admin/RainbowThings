@@ -71,14 +71,6 @@
       }
     ]
   },
-  "desph_extreme": {
-    "sounds": [
-      {
-        "name": "netpixelmod:fizika-razrushieniia_sxtreme",
-        "stream": false
-      }
-    ]
-  },
   "tacobot_extreme": {
     "sounds": [
       {
@@ -187,6 +179,14 @@
     "sounds": [
       {
         "name": "netpixelmod:3_extreme",
+        "stream": false
+      }
+    ]
+  },
+  "desph_extreme": {
+    "sounds": [
+      {
+        "name": "netpixelmod:fizika-razrushieniia_extreme",
         "stream": false
       }
     ]
