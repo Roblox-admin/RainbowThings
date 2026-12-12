@@ -16,7 +16,6 @@ public class NetpixelmodModSounds {
 	public static final DeferredRegister<SoundEvent> REGISTRY = DeferredRegister.create(Registries.SOUND_EVENT, NetpixelmodMod.MODID);
 	public static final DeferredHolder<SoundEvent, SoundEvent> RAINTACO = REGISTRY.register("raintaco", () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("netpixelmod", "raintaco")));
 	public static final DeferredHolder<SoundEvent, SoundEvent> SAL = REGISTRY.register("sal", () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("netpixelmod", "sal")));
-	public static final DeferredHolder<SoundEvent, SoundEvent> TACOBOT = REGISTRY.register("tacobot", () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("netpixelmod", "tacobot")));
 	public static final DeferredHolder<SoundEvent, SoundEvent> DESPH = REGISTRY.register("desph", () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("netpixelmod", "desph")));
 	public static final DeferredHolder<SoundEvent, SoundEvent> IDK = REGISTRY.register("idk", () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("netpixelmod", "idk")));
 	public static final DeferredHolder<SoundEvent, SoundEvent> BG1 = REGISTRY.register("bg1", () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("netpixelmod", "bg1")));
@@ -38,4 +37,5 @@ public class NetpixelmodModSounds {
 	public static final DeferredHolder<SoundEvent, SoundEvent> BG2_EXTREME = REGISTRY.register("bg2_extreme", () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("netpixelmod", "bg2_extreme")));
 	public static final DeferredHolder<SoundEvent, SoundEvent> BG3_EXTREME = REGISTRY.register("bg3_extreme", () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("netpixelmod", "bg3_extreme")));
 	public static final DeferredHolder<SoundEvent, SoundEvent> DESPH_EXTREME = REGISTRY.register("desph_extreme", () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("netpixelmod", "desph_extreme")));
+	public static final DeferredHolder<SoundEvent, SoundEvent> TACOBOT = REGISTRY.register("tacobot", () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath("netpixelmod", "tacobot")));
 }

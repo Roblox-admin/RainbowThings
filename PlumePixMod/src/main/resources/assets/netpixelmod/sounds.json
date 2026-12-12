@@ -15,14 +15,6 @@
       }
     ]
   },
-  "tacobot": {
-    "sounds": [
-      {
-        "name": "netpixelmod:tacobot-3000",
-        "stream": false
-      }
-    ]
-  },
   "desph": {
     "sounds": [
       {
@@ -187,6 +179,14 @@
     "sounds": [
       {
         "name": "netpixelmod:fizika-razrushieniia_extreme",
+        "stream": false
+      }
+    ]
+  },
+  "tacobot": {
+    "sounds": [
+      {
+        "name": "netpixelmod:tacobot_3000",
         "stream": false
       }
     ]
