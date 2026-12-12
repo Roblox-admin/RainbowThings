@@ -56,5 +56,22 @@
   "item.netpixelmod.liquid_rainbow_bucket": "Жидкая радуга",
   "block.netpixelmod.liquid_rainbow": "Liquid Rainbow",
   "fluid_type.netpixelmod.liquid_rainbow": "Liquid Rainbow",
-  "fluid.netpixelmod.liquid_rainbow": "Liquid Rainbow"
+  "fluid.netpixelmod.liquid_rainbow": "Liquid Rainbow",
+  "subtitles.bgl": "",
+  "subtitles.bgl_extreme": "",
+  "subtitles.raintaco_extreme": "",
+  "subtitles.desph_extreme": "",
+  "subtitles.tacobot_extreme": "",
+  "subtitles.bgl1": "",
+  "subtitles.bgl1_extreme": "",
+  "subtitles.bgl2": "",
+  "subtitles.bgl2_extreme": "",
+  "subtitles.bgl3": "",
+  "subtitles.bgl3_extreme": "",
+  "subtitles.idk_extreme": "",
+  "subtitles.recroom_extreme": "",
+  "subtitles.sal_extreme": "",
+  "subtitles.bg1_extreme": "",
+  "subtitles.bg2_extreme": "",
+  "subtitles.bg3_extreme": ""
 }

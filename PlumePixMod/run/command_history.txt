@@ -1,38 +1,50 @@
-/playsound netpixelmod:bg1
-/playsound netpixelmod:bg2
-/playsound netpixelmod:bg3
-/stopsound
 /stopsound @a
-/playsound netpixelmod:bg3
-/playsound netpixelmod:desph
+/playsound netpixelmod:bgl_extreme master @a ~ ~ ~ 1 1 0
 /stopsound @a
-/playsound netpixelmod:idk
-/playsound netpixelmod:desph
+/playsound netpixelmod:bgl_extreme master @a ~ ~ ~ 1 1 0
 /stopsound @a
-/playsound netpixelmod:raintaco
+/playsound netpixelmod:bgl_extreme master @a ~ ~ ~ 1 1 0
 /stopsound @a
-/playsound netpixelmod:recroommms
+/playsound netpixelmod:bgl_extreme master @a ~ ~ ~ 1 1 0
 /stopsound @a
-/playsound netpixelmod:sal
+/playsound
 /stopsound @a
-/playsound netpixelmod:tacobot
+/playsound
+/playsound netpixelmod:bgl1
 /stopsound @a
-/playsound netpixelmod:sal
-/stopsound
+/playsound netpixelmod:bgl1_extreme
 /stopsound @a
-/playsound netpixelmod:recroom
+/playsound netpixelmod:bgl1_extreme
 /stopsound @a
-/playsound netpixelmod:recroom
+/playsound netpixelmod:bgl2
 /stopsound @a
-/time set night
-/time set day
-/time set night
-/time set day
-/time set night
-/time set day
-/time set night
-/time set day
-/time set night
-/time set day
-/time set night
-/time set day
+/playsound netpixelmod:bgl2
+/stopsound @a
+/playsound netpixelmod:bgl2_extreme
+/stopsound @a
+/playsound netpixelmod:bgl3
+/stopsound @a
+/playsound netpixelmod:bgl3_extreme
+/stopsound @a
+/playsound netpixelmod:bgl3
+/stopsound @a
+/playsound netpixelmod:bgl3_extreme
+/stopsound @a
+/playsound netpixelmod:bg1_extreme
+/stopsound @a
+/playsound netpixelmod:bg2_extreme
+/stopsound @a
+/playsound netpixelmod:bg3_extreme
+/stopsound @a
+/playsound netpixelmod:desph_extreme
+/stopsound @a
+/playsound netpixelmod:idk_extreme
+/stopsound @a
+/playsound netpixelmod:recroom_extreme
+/stopsound @a
+/playsound netpixelmod:raintaco_extreme
+/stopsound @a
+/playsound netpixelmod:sal_extreme
+/stopsound @a
+/playsound netpixelmod:tacobot_extreme
+/stopsound @a
