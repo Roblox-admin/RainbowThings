@@ -338,6 +338,18 @@
           "src/main/resources/assets/netpixelmod/models/block/liquid_rainbow.json"
         ]
       }
+    },
+    {
+      "name": "WelcomeMessage",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "welcome_message",
+      "metadata": {
+        "files": [
+          "src/main/java/mod/netpix/plumepixmod/WelcomeMessage.java"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -641,7 +653,7 @@
   "workspaceSettings": {
     "modid": "netpixelmod",
     "modName": "PlumePix Mod Pro",
-    "version": "2.0.6",
+    "version": "2.0.7",
     "description": "Этот мод много чего добавляет.",
     "author": "про супер игрок",
     "websiteURL": "https://github.com/Roblox-admin/RainbowThings",

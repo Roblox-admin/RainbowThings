@@ -1,0 +1,3 @@
+# Приветствие игроку при входе. %player% = ник игрока.
+# Можно обычный текст с §-кодами или JSON как в /tellraw.
+welcomeMessage = [{"text":"[PlumePix Server]","color":"dark_purple","bold":true,"hoverEvent":{"action":"show_text","contents":"Название сервера"}},{"text":"\nWelcome to the server!","color":"white","bold":false,"hoverEvent":{"action":"show_text","contents":"Приветствие"}}]

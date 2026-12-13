@@ -359,14 +359,6 @@
       "subtitle": ""
     },
     {
-      "name": "tacobot",
-      "files": [
-        "tacobot-3000"
-      ],
-      "category": "master",
-      "subtitle": ""
-    },
-    {
       "name": "desph",
       "files": [
         "fizika-razrushieniia"
@@ -529,7 +521,15 @@
     {
       "name": "desph_extreme",
       "files": [
-        "fizika-razrushieniia_sxtreme"
+        "fizika-razrushieniia_extreme"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "tacobot",
+      "files": [
+        "tacobot_3000"
       ],
       "category": "master",
       "subtitle": ""
@@ -641,7 +641,7 @@
   "workspaceSettings": {
     "modid": "netpixelmod",
     "modName": "PlumePix Mod Pro",
-    "version": "2.0.5",
+    "version": "2.0.6",
     "description": "Этот мод много чего добавляет.",
     "author": "про супер игрок",
     "websiteURL": "https://github.com/Roblox-admin/RainbowThings",
