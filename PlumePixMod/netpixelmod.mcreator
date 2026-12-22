@@ -427,22 +427,6 @@
       "subtitle": ""
     },
     {
-      "name": "bgl1",
-      "files": [
-        "loading"
-      ],
-      "category": "master",
-      "subtitle": ""
-    },
-    {
-      "name": "bgl1_extreme",
-      "files": [
-        "loading_extreme"
-      ],
-      "category": "master",
-      "subtitle": ""
-    },
-    {
       "name": "bgl2",
       "files": [
         "loading_2"
@@ -542,6 +526,22 @@
       "name": "tacobot",
       "files": [
         "tacobot_3000"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "bgl1",
+      "files": [
+        "loading"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "bgl1_extreme",
+      "files": [
+        "loading_extreme"
       ],
       "category": "master",
       "subtitle": ""
@@ -653,7 +653,7 @@
   "workspaceSettings": {
     "modid": "netpixelmod",
     "modName": "PlumePix Mod Pro",
-    "version": "2.0.7",
+    "version": "2.0.8",
     "description": "Этот мод много чего добавляет.",
     "author": "про супер игрок",
     "websiteURL": "https://github.com/Roblox-admin/RainbowThings",

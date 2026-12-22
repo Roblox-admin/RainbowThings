@@ -71,22 +71,6 @@
       }
     ]
   },
-  "bgl1": {
-    "sounds": [
-      {
-        "name": "netpixelmod:loading",
-        "stream": false
-      }
-    ]
-  },
-  "bgl1_extreme": {
-    "sounds": [
-      {
-        "name": "netpixelmod:loading_extreme",
-        "stream": false
-      }
-    ]
-  },
   "bgl2": {
     "sounds": [
       {
@@ -187,6 +171,22 @@
     "sounds": [
       {
         "name": "netpixelmod:tacobot_3000",
+        "stream": false
+      }
+    ]
+  },
+  "bgl1": {
+    "sounds": [
+      {
+        "name": "netpixelmod:loading",
+        "stream": false
+      }
+    ]
+  },
+  "bgl1_extreme": {
+    "sounds": [
+      {
+        "name": "netpixelmod:loading_extreme",
         "stream": false
       }
     ]

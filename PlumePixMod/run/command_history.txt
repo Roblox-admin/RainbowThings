@@ -1,9 +1,3 @@
-/playsound netpixelmod:bgl2_extreme
-/stopsound @a
-/playsound netpixelmod:bgl3
-/stopsound @a
-/playsound netpixelmod:bgl3_extreme
-/stopsound @a
 /playsound netpixelmod:bgl3
 /stopsound @a
 /playsound netpixelmod:bgl3_extreme
@@ -47,4 +41,10 @@
 /playsound netpixelmod:tacobot
 /stopsound @a
 /playsound netpixelmod:tacobot
+/stopsound @a
+/playsound netpixelmod:bg1
+/stopsound @a
+/playsound netpixelmod:bgl1
+/stopsound @a
+/playsound netpixelmod:bgl1_extreme
 /stopsound @a
