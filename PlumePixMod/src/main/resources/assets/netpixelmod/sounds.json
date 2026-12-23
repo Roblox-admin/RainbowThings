@@ -87,34 +87,10 @@
       }
     ]
   },
-  "bgl3": {
-    "sounds": [
-      {
-        "name": "netpixelmod:loading_3",
-        "stream": false
-      }
-    ]
-  },
-  "bgl3_extreme": {
-    "sounds": [
-      {
-        "name": "netpixelmod:loading_3_extreme",
-        "stream": false
-      }
-    ]
-  },
   "recroom": {
     "sounds": [
       {
         "name": "netpixelmod:recroom",
-        "stream": false
-      }
-    ]
-  },
-  "idk_extreme": {
-    "sounds": [
-      {
-        "name": "netpixelmod:khz-chto_extreme.ogg",
         "stream": false
       }
     ]
@@ -175,6 +151,22 @@
       }
     ]
   },
+  "bgl3": {
+    "sounds": [
+      {
+        "name": "netpixelmod:loading_3",
+        "stream": false
+      }
+    ]
+  },
+  "bgl3_extreme": {
+    "sounds": [
+      {
+        "name": "netpixelmod:loading_3_extreme",
+        "stream": false
+      }
+    ]
+  },
   "bgl1": {
     "sounds": [
       {
@@ -187,6 +179,14 @@
     "sounds": [
       {
         "name": "netpixelmod:loading_extreme",
+        "stream": false
+      }
+    ]
+  },
+  "idk_extreme": {
+    "sounds": [
+      {
+        "name": "netpixelmod:khz-chto_extreme",
         "stream": false
       }
     ]

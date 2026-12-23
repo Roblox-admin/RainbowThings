@@ -1,0 +1,8 @@
+{
+  "comparator_output": 0,
+  "description": {
+    "translate": "item.netpixelmod.disk_idk.desc"
+  },
+  "length_in_seconds": 23,
+  "sound_event": "netpixelmod:idk"
+}

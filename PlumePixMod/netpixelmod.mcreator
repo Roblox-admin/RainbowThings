@@ -31,8 +31,8 @@
       "registry_name": "anim_re",
       "metadata": {
         "files": [
-          "src/main/java/mod/netpix/plumepixmod/item/AnimReItem.java",
-          "src/main/resources/assets/netpixelmod/models/item/anim_re.json"
+          "src/main/resources/assets/netpixelmod/models/item/anim_re.json",
+          "src/main/java/mod/netpix/plumepixmod/item/AnimReItem.java"
         ]
       }
     },
@@ -70,8 +70,8 @@
       "registry_name": "yell_em",
       "metadata": {
         "files": [
-          "src/main/resources/assets/netpixelmod/models/item/yell_em.json",
-          "src/main/java/mod/netpix/plumepixmod/item/YellEmItem.java"
+          "src/main/java/mod/netpix/plumepixmod/item/YellEmItem.java",
+          "src/main/resources/assets/netpixelmod/models/item/yell_em.json"
         ]
       }
     },
@@ -83,8 +83,8 @@
       "registry_name": "lb_em",
       "metadata": {
         "files": [
-          "src/main/java/mod/netpix/plumepixmod/item/LBEmItem.java",
-          "src/main/resources/assets/netpixelmod/models/item/lb_em.json"
+          "src/main/resources/assets/netpixelmod/models/item/lb_em.json",
+          "src/main/java/mod/netpix/plumepixmod/item/LBEmItem.java"
         ]
       }
     },
@@ -96,8 +96,8 @@
       "registry_name": "blue_em",
       "metadata": {
         "files": [
-          "src/main/resources/assets/netpixelmod/models/item/blue_em.json",
-          "src/main/java/mod/netpix/plumepixmod/item/BlueEmItem.java"
+          "src/main/java/mod/netpix/plumepixmod/item/BlueEmItem.java",
+          "src/main/resources/assets/netpixelmod/models/item/blue_em.json"
         ]
       }
     },
@@ -134,11 +134,11 @@
       "registry_name": "anim_rb",
       "metadata": {
         "files": [
-          "src/main/resources/assets/netpixelmod/models/block/anim_rb.json",
-          "src/main/java/mod/netpix/plumepixmod/block/AnimRBBlock.java",
           "src/main/resources/assets/netpixelmod/blockstates/anim_rb.json",
+          "src/main/resources/data/netpixelmod/loot_table/blocks/anim_rb.json",
           "src/main/resources/assets/netpixelmod/models/item/anim_rb.json",
-          "src/main/resources/data/netpixelmod/loot_table/blocks/anim_rb.json"
+          "src/main/java/mod/netpix/plumepixmod/block/AnimRBBlock.java",
+          "src/main/resources/assets/netpixelmod/models/block/anim_rb.json"
         ]
       }
     },
@@ -150,11 +150,11 @@
       "registry_name": "rb",
       "metadata": {
         "files": [
+          "src/main/resources/data/netpixelmod/loot_table/blocks/rb.json",
           "src/main/resources/assets/netpixelmod/models/item/rb.json",
           "src/main/resources/assets/netpixelmod/models/block/rb.json",
-          "src/main/resources/assets/netpixelmod/blockstates/rb.json",
-          "src/main/resources/data/netpixelmod/loot_table/blocks/rb.json",
-          "src/main/java/mod/netpix/plumepixmod/block/RbBlock.java"
+          "src/main/java/mod/netpix/plumepixmod/block/RbBlock.java",
+          "src/main/resources/assets/netpixelmod/blockstates/rb.json"
         ]
       }
     },
@@ -329,13 +329,13 @@
       "registry_name": "liquid_rainbow",
       "metadata": {
         "files": [
+          "src/main/resources/assets/netpixelmod/models/block/liquid_rainbow.json",
           "src/main/java/mod/netpix/plumepixmod/fluid/LiquidRainbowFluid.java",
           "src/main/resources/assets/netpixelmod/models/item/liquid_rainbow_bucket.json",
           "src/main/java/mod/netpix/plumepixmod/block/LiquidRainbowBlock.java",
           "src/main/java/mod/netpix/plumepixmod/fluid/types/LiquidRainbowFluidType.java",
           "src/main/java/mod/netpix/plumepixmod/item/LiquidRainbowItem.java",
-          "src/main/resources/assets/netpixelmod/blockstates/liquid_rainbow.json",
-          "src/main/resources/assets/netpixelmod/models/block/liquid_rainbow.json"
+          "src/main/resources/assets/netpixelmod/blockstates/liquid_rainbow.json"
         ]
       }
     },
@@ -349,6 +349,382 @@
         "files": [
           "src/main/java/mod/netpix/plumepixmod/WelcomeMessage.java"
         ]
+      }
+    },
+    {
+      "name": "Diskbg1",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "diskbg_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/netpixelmod/models/item/diskbg_1.json",
+          "src/main/resources/data/netpixelmod/jukebox_song/diskbg_1.json",
+          "src/main/java/mod/netpix/plumepixmod/item/Diskbg1Item.java"
+        ]
+      }
+    },
+    {
+      "name": "Diskbg2",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "diskbg_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/netpixelmod/models/item/diskbg_2.json",
+          "src/main/java/mod/netpix/plumepixmod/item/Diskbg2Item.java",
+          "src/main/resources/data/netpixelmod/jukebox_song/diskbg_2.json"
+        ]
+      }
+    },
+    {
+      "name": "Diskbg3",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "diskbg_3",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/netpixelmod/jukebox_song/diskbg_3.json",
+          "src/main/resources/assets/netpixelmod/models/item/diskbg_3.json",
+          "src/main/java/mod/netpix/plumepixmod/item/Diskbg3Item.java"
+        ]
+      }
+    },
+    {
+      "name": "DiskRainTacos",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "disk_rain_tacos",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/netpixelmod/models/item/disk_rain_tacos.json",
+          "src/main/java/mod/netpix/plumepixmod/item/DiskRainTacosItem.java",
+          "src/main/resources/data/netpixelmod/jukebox_song/disk_rain_tacos.json"
+        ]
+      }
+    },
+    {
+      "name": "DiskSAL",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "disk_sal",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/netpixelmod/models/item/disk_sal.json",
+          "src/main/java/mod/netpix/plumepixmod/item/DiskSALItem.java",
+          "src/main/resources/data/netpixelmod/jukebox_song/disk_sal.json"
+        ]
+      }
+    },
+    {
+      "name": "DiskDesPh",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "disk_des_ph",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/netpixelmod/models/item/disk_des_ph.json",
+          "src/main/java/mod/netpix/plumepixmod/item/DiskDesPhItem.java",
+          "src/main/resources/data/netpixelmod/jukebox_song/disk_des_ph.json"
+        ]
+      }
+    },
+    {
+      "name": "DiskIDK",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "disk_idk",
+      "metadata": {
+        "files": [
+          "src/main/java/mod/netpix/plumepixmod/item/DiskIDKItem.java",
+          "src/main/resources/assets/netpixelmod/models/item/disk_idk.json",
+          "src/main/resources/data/netpixelmod/jukebox_song/disk_idk.json"
+        ]
+      }
+    },
+    {
+      "name": "DiskRainTacoExtreme",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "disk_rain_taco_extreme",
+      "metadata": {
+        "files": [
+          "src/main/java/mod/netpix/plumepixmod/item/DiskRainTacoExtremeItem.java",
+          "src/main/resources/data/netpixelmod/jukebox_song/disk_rain_taco_extreme.json",
+          "src/main/resources/assets/netpixelmod/models/item/disk_rain_taco_extreme.json"
+        ]
+      }
+    },
+    {
+      "name": "DiskTacoBotExtreme",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "disk_taco_bot_extreme",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/netpixelmod/models/item/disk_taco_bot_extreme.json",
+          "src/main/resources/data/netpixelmod/jukebox_song/disk_taco_bot_extreme.json",
+          "src/main/java/mod/netpix/plumepixmod/item/DiskTacoBotExtremeItem.java"
+        ]
+      }
+    },
+    {
+      "name": "DiskBGL2",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "disk_bgl_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/netpixelmod/models/item/disk_bgl_2.json",
+          "src/main/java/mod/netpix/plumepixmod/item/DiskBGL2Item.java",
+          "src/main/resources/data/netpixelmod/jukebox_song/disk_bgl_2.json"
+        ]
+      }
+    },
+    {
+      "name": "DiskBGL2Extreme",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "disk_bgl_2_extreme",
+      "metadata": {
+        "files": [
+          "src/main/java/mod/netpix/plumepixmod/item/DiskBGL2ExtremeItem.java",
+          "src/main/resources/assets/netpixelmod/models/item/disk_bgl_2_extreme.json",
+          "src/main/resources/data/netpixelmod/jukebox_song/disk_bgl_2_extreme.json"
+        ]
+      }
+    },
+    {
+      "name": "DiskRecRoom",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "disk_rec_room",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/netpixelmod/jukebox_song/disk_rec_room.json",
+          "src/main/resources/assets/netpixelmod/models/item/disk_rec_room.json",
+          "src/main/java/mod/netpix/plumepixmod/item/DiskRecRoomItem.java"
+        ]
+      }
+    },
+    {
+      "name": "DiskIDKExtreme",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "disk_idk_extreme",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/netpixelmod/models/item/disk_idk_extreme.json",
+          "src/main/java/mod/netpix/plumepixmod/item/DiskIDKExtremeItem.java",
+          "src/main/resources/data/netpixelmod/jukebox_song/disk_idk_extreme.json"
+        ]
+      }
+    },
+    {
+      "name": "DiskRecRoomExtreme",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "disk_rec_room_extreme",
+      "metadata": {
+        "files": [
+          "src/main/java/mod/netpix/plumepixmod/item/DiskRecRoomExtremeItem.java",
+          "src/main/resources/assets/netpixelmod/models/item/disk_rec_room_extreme.json",
+          "src/main/resources/data/netpixelmod/jukebox_song/disk_rec_room_extreme.json"
+        ]
+      }
+    },
+    {
+      "name": "DiskSALextreme",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "disk_sa_lextreme",
+      "metadata": {
+        "files": [
+          "src/main/java/mod/netpix/plumepixmod/item/DiskSALextremeItem.java",
+          "src/main/resources/assets/netpixelmod/models/item/disk_sa_lextreme.json",
+          "src/main/resources/data/netpixelmod/jukebox_song/disk_sa_lextreme.json"
+        ]
+      }
+    },
+    {
+      "name": "DiskBG1Extreme",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "disk_bg_1_extreme",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/netpixelmod/models/item/disk_bg_1_extreme.json",
+          "src/main/resources/data/netpixelmod/jukebox_song/disk_bg_1_extreme.json",
+          "src/main/java/mod/netpix/plumepixmod/item/DiskBG1ExtremeItem.java"
+        ]
+      }
+    },
+    {
+      "name": "DiskBG2Extreme",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "disk_bg_2_extreme",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/netpixelmod/models/item/disk_bg_2_extreme.json",
+          "src/main/java/mod/netpix/plumepixmod/item/DiskBG2ExtremeItem.java",
+          "src/main/resources/data/netpixelmod/jukebox_song/disk_bg_2_extreme.json"
+        ]
+      }
+    },
+    {
+      "name": "DiskBG3Extreme",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "disk_bg_3_extreme",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/netpixelmod/models/item/disk_bg_3_extreme.json",
+          "src/main/java/mod/netpix/plumepixmod/item/DiskBG3ExtremeItem.java",
+          "src/main/resources/data/netpixelmod/jukebox_song/disk_bg_3_extreme.json"
+        ]
+      }
+    },
+    {
+      "name": "DiskDesPhExtreme",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "disk_des_ph_extreme",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/netpixelmod/jukebox_song/disk_des_ph_extreme.json",
+          "src/main/resources/assets/netpixelmod/models/item/disk_des_ph_extreme.json",
+          "src/main/java/mod/netpix/plumepixmod/item/DiskDesPhExtremeItem.java"
+        ]
+      }
+    },
+    {
+      "name": "DiskTacoBot",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "disk_taco_bot",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/netpixelmod/jukebox_song/disk_taco_bot.json",
+          "src/main/java/mod/netpix/plumepixmod/item/DiskTacoBotItem.java",
+          "src/main/resources/assets/netpixelmod/models/item/disk_taco_bot.json"
+        ]
+      }
+    },
+    {
+      "name": "DiskBGL3",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "disk_bgl_3",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/netpixelmod/jukebox_song/disk_bgl_3.json",
+          "src/main/resources/assets/netpixelmod/models/item/disk_bgl_3.json",
+          "src/main/java/mod/netpix/plumepixmod/item/DiskBGL3Item.java"
+        ]
+      }
+    },
+    {
+      "name": "DiskBGL3Extreme",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "disk_bgl_3_extreme",
+      "metadata": {
+        "files": [
+          "src/main/java/mod/netpix/plumepixmod/item/DiskBGL3ExtremeItem.java",
+          "src/main/resources/data/netpixelmod/jukebox_song/disk_bgl_3_extreme.json",
+          "src/main/resources/assets/netpixelmod/models/item/disk_bgl_3_extreme.json"
+        ]
+      }
+    },
+    {
+      "name": "DiskBGL1",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "disk_bgl_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/netpixelmod/jukebox_song/disk_bgl_1.json",
+          "src/main/java/mod/netpix/plumepixmod/item/DiskBGL1Item.java",
+          "src/main/resources/assets/netpixelmod/models/item/disk_bgl_1.json"
+        ]
+      }
+    },
+    {
+      "name": "DiskBGL1Extreme",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "disk_bgl_1_extreme",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/netpixelmod/models/item/disk_bgl_1_extreme.json",
+          "src/main/java/mod/netpix/plumepixmod/item/DiskBGL1ExtremeItem.java",
+          "src/main/resources/data/netpixelmod/jukebox_song/disk_bgl_1_extreme.json"
+        ]
+      }
+    },
+    {
+      "name": "MusicDisks",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "music_disks",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Emeralds",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "emeralds",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "EmeraldBlocks",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "emerald_blocks",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Fluids",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fluids",
+      "metadata": {
+        "files": []
       }
     }
   ],
@@ -443,33 +819,9 @@
       "subtitle": ""
     },
     {
-      "name": "bgl3",
-      "files": [
-        "loading_3"
-      ],
-      "category": "master",
-      "subtitle": ""
-    },
-    {
-      "name": "bgl3_extreme",
-      "files": [
-        "loading_3_extreme"
-      ],
-      "category": "neutral",
-      "subtitle": ""
-    },
-    {
       "name": "recroom",
       "files": [
         "recroom"
-      ],
-      "category": "master",
-      "subtitle": ""
-    },
-    {
-      "name": "idk_extreme",
-      "files": [
-        "khz-chto_extreme.ogg"
       ],
       "category": "master",
       "subtitle": ""
@@ -531,6 +883,22 @@
       "subtitle": ""
     },
     {
+      "name": "bgl3",
+      "files": [
+        "loading_3"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
+      "name": "bgl3_extreme",
+      "files": [
+        "loading_3_extreme"
+      ],
+      "category": "master",
+      "subtitle": ""
+    },
+    {
       "name": "bgl1",
       "files": [
         "loading"
@@ -545,14 +913,132 @@
       ],
       "category": "master",
       "subtitle": ""
+    },
+    {
+      "name": "idk_extreme",
+      "files": [
+        "khz-chto_extreme"
+      ],
+      "category": "master",
+      "subtitle": ""
     }
   ],
   "tag_elements": {
+    "ITEMS:minecraft:music_discs": [
+      "~DiskBGL1Extreme@CUSTOM:DiskBGL1Extreme",
+      "~DiskBGL1@CUSTOM:DiskBGL1",
+      "~DiskBGL3Extreme@CUSTOM:DiskBGL3Extreme",
+      "~DiskBGL3@CUSTOM:DiskBGL3",
+      "~DiskTacoBot@CUSTOM:DiskTacoBot",
+      "~DiskDesPhExtreme@CUSTOM:DiskDesPhExtreme",
+      "~DiskBG3Extreme@CUSTOM:DiskBG3Extreme",
+      "~DiskBG2Extreme@CUSTOM:DiskBG2Extreme",
+      "~DiskBG1Extreme@CUSTOM:DiskBG1Extreme",
+      "~DiskSALextreme@CUSTOM:DiskSALextreme",
+      "~DiskRecRoomExtreme@CUSTOM:DiskRecRoomExtreme",
+      "~DiskIDKExtreme@CUSTOM:DiskIDKExtreme",
+      "~DiskRecRoom@CUSTOM:DiskRecRoom",
+      "~DiskBGL2Extreme@CUSTOM:DiskBGL2Extreme",
+      "~DiskBGL2@CUSTOM:DiskBGL2",
+      "~DiskTacoBotExtreme@CUSTOM:DiskTacoBotExtreme",
+      "~DiskRainTacoExtreme@CUSTOM:DiskRainTacoExtreme",
+      "~DiskIDK@CUSTOM:DiskIDK",
+      "~DiskDesPh@CUSTOM:DiskDesPh",
+      "~DiskSAL@CUSTOM:DiskSAL",
+      "~DiskRainTacos@CUSTOM:DiskRainTacos",
+      "~Diskbg3@CUSTOM:Diskbg3",
+      "~Diskbg2@CUSTOM:Diskbg2",
+      "~Diskbg1@CUSTOM:Diskbg1"
+    ],
     "BLOCKS:minecraft:replaceable": [
       "~LiquidRainbow@CUSTOM:LiquidRainbow"
     ]
   },
-  "tab_element_order": {},
+  "tab_element_order": {
+    "CUSTOM:RainbowBlockMod": [
+      "Re",
+      "AnimRe",
+      "RedEm",
+      "OranEm",
+      "YellEm",
+      "LBEm",
+      "BlueEm",
+      "CrimEm",
+      "AnimRB",
+      "Rb",
+      "Odinr",
+      "Dvar",
+      "Trir",
+      "Pyatr",
+      "Desyatr",
+      "Stor",
+      "Tisyachyar",
+      "Pyattisyachr",
+      "MoneyPack15K",
+      "LiquidRainbow",
+      "Diskbg1",
+      "Diskbg2",
+      "Diskbg3",
+      "DiskRainTacos",
+      "DiskSAL",
+      "DiskDesPh",
+      "DiskIDK",
+      "DiskRainTacoExtreme",
+      "DiskTacoBotExtreme",
+      "DiskBGL2",
+      "DiskBGL2Extreme",
+      "DiskRecRoom",
+      "DiskIDKExtreme",
+      "DiskRecRoomExtreme",
+      "DiskSALextreme",
+      "DiskBG1Extreme",
+      "DiskBG2Extreme",
+      "DiskBG3Extreme",
+      "DiskDesPhExtreme",
+      "DiskTacoBot",
+      "DiskBGL3",
+      "DiskBGL3Extreme",
+      "DiskBGL1",
+      "DiskBGL1Extreme"
+    ],
+    "CUSTOM:Ppmmoney": [
+      "Odinr",
+      "Dvar",
+      "Trir",
+      "Pyatr",
+      "Desyatr",
+      "Stor",
+      "Tisyachyar",
+      "Pyattisyachr",
+      "MoneyPack15K"
+    ],
+    "CUSTOM:MusicDisks": [
+      "Diskbg1",
+      "DiskBG1Extreme",
+      "Diskbg2",
+      "DiskBG2Extreme",
+      "Diskbg3",
+      "DiskBG3Extreme",
+      "DiskBGL1",
+      "DiskBGL1Extreme",
+      "DiskBGL2",
+      "DiskBGL2Extreme",
+      "DiskBGL3",
+      "DiskBGL3Extreme",
+      "DiskRainTacos",
+      "DiskRainTacoExtreme",
+      "DiskSAL",
+      "DiskSALextreme",
+      "DiskDesPh",
+      "DiskDesPhExtreme",
+      "DiskIDK",
+      "DiskIDKExtreme",
+      "DiskTacoBot",
+      "DiskTacoBotExtreme",
+      "DiskRecRoom",
+      "DiskRecRoomExtreme"
+    ]
+  },
   "language_map": {
     "en_us": {
       "item.rb.rb": "Радужный блок",
@@ -629,7 +1115,59 @@
       "subtitles.sal_extreme": "",
       "subtitles.bg1_extreme": "",
       "subtitles.bg2_extreme": "",
-      "subtitles.bg3_extreme": ""
+      "subtitles.bg3_extreme": "",
+      "item.netpixelmod.diskbg_1": "BG1",
+      "item.netpixelmod.diskbg_1.desc": "bg1",
+      "item.netpixelmod.diskbg_2": "BG2",
+      "item.netpixelmod.diskbg_2.desc": "bg2",
+      "item.netpixelmod.diskbg_3.desc": "bg3",
+      "item.netpixelmod.diskbg_3": "BG3",
+      "item.netpixelmod.disk_rain_tacos": "Raining Tacos",
+      "item.netpixelmod.disk_rain_tacos.desc": "RainingTacos",
+      "item.netpixelmod.disk_sal": "Sunshine And Laughter",
+      "item.netpixelmod.disk_sal.desc": "SAL",
+      "item.netpixelmod.disk_des_ph.desc": "DesPh",
+      "item.netpixelmod.disk_des_ph": "Ice Wolf",
+      "item.netpixelmod.disk_idk": "Sister Sister",
+      "item.netpixelmod.disk_idk.desc": "IDK",
+      "item.netpixelmod.disk_rain_taco_extreme": "[Extreme] Raining Tacos",
+      "item.netpixelmod.disk_rain_taco_extreme.desc": "RainTaco_Extreme",
+      "item.netpixelmod.disk_taco_bot_extreme": "[Extreme] TacoBot 3000",
+      "item.netpixelmod.disk_taco_bot_extreme.desc": "TacoBot_Extreme",
+      "item.netpixelmod.disk_bgl_2.desc": "BGL2",
+      "item.netpixelmod.disk_bgl_2": "Blockman GO Loading 2",
+      "item.netpixelmod.disk_bgl_2_extreme": "[Extreme] Blockman GO Loading 2",
+      "item.netpixelmod.disk_bgl_2_extreme.desc": "BGL2_Extreme",
+      "item.netpixelmod.disk_rec_room.desc": "RecRoom",
+      "item.netpixelmod.disk_rec_room": "Rec Room Loading",
+      "item.netpixelmod.disk_idk_extreme.desc": "IDK_Extreme",
+      "item.netpixelmod.disk_idk_extreme": "[Extreme] Sister Sister",
+      "item.netpixelmod.disk_rec_room_extreme": "[Extreme] RecRoom Loading",
+      "item.netpixelmod.disk_rec_room_extreme.desc": "RecRoom_Extreme",
+      "item.netpixelmod.disk_sa_lextreme.desc": "SAL_Extreme",
+      "item.netpixelmod.disk_sa_lextreme": "[Extreme] Sunshine And Laughter",
+      "item.netpixelmod.disk_bg_1_extreme": "[Extreme] BG1",
+      "item.netpixelmod.disk_bg_1_extreme.desc": "BG1_Extreme",
+      "item.netpixelmod.disk_bg_2_extreme": "[Extreme] BG2",
+      "item.netpixelmod.disk_bg_2_extreme.desc": "BG2_Exreme",
+      "item.netpixelmod.disk_bg_3_extreme.desc": "BG3_Extreme",
+      "item.netpixelmod.disk_bg_3_extreme": "[Extreme] BG3",
+      "item.netpixelmod.disk_des_ph_extreme": "[Extreme] Ice Wolf",
+      "item.netpixelmod.disk_des_ph_extreme.desc": "DesPh_Extreme",
+      "item.netpixelmod.disk_taco_bot": "TacoBot 3000",
+      "item.netpixelmod.disk_taco_bot.desc": "TacoBot",
+      "item.netpixelmod.disk_bgl_3": "Blockmang GO Loading 3",
+      "item.netpixelmod.disk_bgl_3.desc": "BGL3",
+      "item.netpixelmod.disk_bgl_3_extreme.desc": "BGL3_Extreme",
+      "item.netpixelmod.disk_bgl_3_extreme": "[Extreme] Blockmang GO Loading 3",
+      "item.netpixelmod.disk_bgl_1": "Blockman GO loading 1",
+      "item.netpixelmod.disk_bgl_1.desc": "BGL1",
+      "item.netpixelmod.disk_bgl_1_extreme.desc": "BGL1_Extreme",
+      "item.netpixelmod.disk_bgl_1_extreme": "[Extreme] Blockman GO Loading 1",
+      "item_group.netpixelmod.music_disks": "NetPix/Пластинки",
+      "item_group.netpixelmod.emeralds": "NetPix/Изумруды",
+      "item_group.netpixelmod.emerald_blocks": "NetPix/Блоки",
+      "item_group.netpixelmod.fluids": "NetPix/Жидкости"
     }
   },
   "metadata": {
@@ -653,7 +1191,7 @@
   "workspaceSettings": {
     "modid": "netpixelmod",
     "modName": "PlumePix Mod Pro",
-    "version": "2.0.8",
+    "version": "2.0.9",
     "description": "Этот мод много чего добавляет.",
     "author": "про супер игрок",
     "websiteURL": "https://github.com/Roblox-admin/RainbowThings",

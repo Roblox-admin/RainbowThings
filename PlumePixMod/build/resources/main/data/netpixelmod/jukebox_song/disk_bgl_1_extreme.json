@@ -1,0 +1,8 @@
+{
+  "comparator_output": 0,
+  "description": {
+    "translate": "item.netpixelmod.disk_bgl_1_extreme.desc"
+  },
+  "length_in_seconds": 21,
+  "sound_event": "netpixelmod:bgl1_extreme"
+}

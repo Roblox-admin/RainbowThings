@@ -34,7 +34,8 @@
     "generateBucket": true,
     "textureBucket": "liquidrainbow_bucket",
     "creativeTabs": [
-      "CUSTOM:RainbowBlockMod"
+      "CUSTOM:RainbowBlockMod",
+      "CUSTOM:Fluids"
     ],
     "emptySound": "item.bucket.empty",
     "rarity": "EPIC",

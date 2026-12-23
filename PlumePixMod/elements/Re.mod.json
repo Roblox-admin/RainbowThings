@@ -12,7 +12,8 @@
     "name": "Радужный изумруд",
     "rarity": "EPIC",
     "creativeTabs": [
-      "CUSTOM:RainbowBlockMod"
+      "CUSTOM:RainbowBlockMod",
+      "CUSTOM:Emeralds"
     ],
     "stackSize": 64,
     "enchantability": 999,

@@ -1,0 +1,8 @@
+{
+  "comparator_output": 0,
+  "description": {
+    "translate": "item.netpixelmod.disk_rec_room_extreme.desc"
+  },
+  "length_in_seconds": 29,
+  "sound_event": "netpixelmod:recroom_extreme"
+}

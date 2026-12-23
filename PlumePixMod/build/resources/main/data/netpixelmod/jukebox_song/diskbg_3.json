@@ -1,0 +1,8 @@
+{
+  "comparator_output": 0,
+  "description": {
+    "translate": "item.netpixelmod.diskbg_3.desc"
+  },
+  "length_in_seconds": 16,
+  "sound_event": "netpixelmod:bg3"
+}

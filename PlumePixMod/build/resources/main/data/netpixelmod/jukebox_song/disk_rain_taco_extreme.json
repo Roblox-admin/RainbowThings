@@ -1,0 +1,8 @@
+{
+  "comparator_output": 0,
+  "description": {
+    "translate": "item.netpixelmod.disk_rain_taco_extreme.desc"
+  },
+  "length_in_seconds": 92,
+  "sound_event": "netpixelmod:raintaco_extreme"
+}

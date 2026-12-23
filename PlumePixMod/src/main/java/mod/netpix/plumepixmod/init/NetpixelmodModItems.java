@@ -43,6 +43,30 @@ public class NetpixelmodModItems {
 	public static final DeferredItem<Item> PYATTISYACHR;
 	public static final DeferredItem<Item> MONEY_PACK_15_K;
 	public static final DeferredItem<Item> LIQUID_RAINBOW_BUCKET;
+	public static final DeferredItem<Item> DISKBG_1;
+	public static final DeferredItem<Item> DISKBG_2;
+	public static final DeferredItem<Item> DISKBG_3;
+	public static final DeferredItem<Item> DISK_RAIN_TACOS;
+	public static final DeferredItem<Item> DISK_SAL;
+	public static final DeferredItem<Item> DISK_DES_PH;
+	public static final DeferredItem<Item> DISK_IDK;
+	public static final DeferredItem<Item> DISK_RAIN_TACO_EXTREME;
+	public static final DeferredItem<Item> DISK_TACO_BOT_EXTREME;
+	public static final DeferredItem<Item> DISK_BGL_2;
+	public static final DeferredItem<Item> DISK_BGL_2_EXTREME;
+	public static final DeferredItem<Item> DISK_REC_ROOM;
+	public static final DeferredItem<Item> DISK_IDK_EXTREME;
+	public static final DeferredItem<Item> DISK_REC_ROOM_EXTREME;
+	public static final DeferredItem<Item> DISK_SA_LEXTREME;
+	public static final DeferredItem<Item> DISK_BG_1_EXTREME;
+	public static final DeferredItem<Item> DISK_BG_2_EXTREME;
+	public static final DeferredItem<Item> DISK_BG_3_EXTREME;
+	public static final DeferredItem<Item> DISK_DES_PH_EXTREME;
+	public static final DeferredItem<Item> DISK_TACO_BOT;
+	public static final DeferredItem<Item> DISK_BGL_3;
+	public static final DeferredItem<Item> DISK_BGL_3_EXTREME;
+	public static final DeferredItem<Item> DISK_BGL_1;
+	public static final DeferredItem<Item> DISK_BGL_1_EXTREME;
 	static {
 		RE = REGISTRY.register("re", ReItem::new);
 		ANIM_RE = REGISTRY.register("anim_re", AnimReItem::new);
@@ -64,6 +88,30 @@ public class NetpixelmodModItems {
 		PYATTISYACHR = REGISTRY.register("pyattisyachr", PyattisyachrItem::new);
 		MONEY_PACK_15_K = REGISTRY.register("money_pack_15_k", MoneyPack15KItem::new);
 		LIQUID_RAINBOW_BUCKET = REGISTRY.register("liquid_rainbow_bucket", LiquidRainbowItem::new);
+		DISKBG_1 = REGISTRY.register("diskbg_1", Diskbg1Item::new);
+		DISKBG_2 = REGISTRY.register("diskbg_2", Diskbg2Item::new);
+		DISKBG_3 = REGISTRY.register("diskbg_3", Diskbg3Item::new);
+		DISK_RAIN_TACOS = REGISTRY.register("disk_rain_tacos", DiskRainTacosItem::new);
+		DISK_SAL = REGISTRY.register("disk_sal", DiskSALItem::new);
+		DISK_DES_PH = REGISTRY.register("disk_des_ph", DiskDesPhItem::new);
+		DISK_IDK = REGISTRY.register("disk_idk", DiskIDKItem::new);
+		DISK_RAIN_TACO_EXTREME = REGISTRY.register("disk_rain_taco_extreme", DiskRainTacoExtremeItem::new);
+		DISK_TACO_BOT_EXTREME = REGISTRY.register("disk_taco_bot_extreme", DiskTacoBotExtremeItem::new);
+		DISK_BGL_2 = REGISTRY.register("disk_bgl_2", DiskBGL2Item::new);
+		DISK_BGL_2_EXTREME = REGISTRY.register("disk_bgl_2_extreme", DiskBGL2ExtremeItem::new);
+		DISK_REC_ROOM = REGISTRY.register("disk_rec_room", DiskRecRoomItem::new);
+		DISK_IDK_EXTREME = REGISTRY.register("disk_idk_extreme", DiskIDKExtremeItem::new);
+		DISK_REC_ROOM_EXTREME = REGISTRY.register("disk_rec_room_extreme", DiskRecRoomExtremeItem::new);
+		DISK_SA_LEXTREME = REGISTRY.register("disk_sa_lextreme", DiskSALextremeItem::new);
+		DISK_BG_1_EXTREME = REGISTRY.register("disk_bg_1_extreme", DiskBG1ExtremeItem::new);
+		DISK_BG_2_EXTREME = REGISTRY.register("disk_bg_2_extreme", DiskBG2ExtremeItem::new);
+		DISK_BG_3_EXTREME = REGISTRY.register("disk_bg_3_extreme", DiskBG3ExtremeItem::new);
+		DISK_DES_PH_EXTREME = REGISTRY.register("disk_des_ph_extreme", DiskDesPhExtremeItem::new);
+		DISK_TACO_BOT = REGISTRY.register("disk_taco_bot", DiskTacoBotItem::new);
+		DISK_BGL_3 = REGISTRY.register("disk_bgl_3", DiskBGL3Item::new);
+		DISK_BGL_3_EXTREME = REGISTRY.register("disk_bgl_3_extreme", DiskBGL3ExtremeItem::new);
+		DISK_BGL_1 = REGISTRY.register("disk_bgl_1", DiskBGL1Item::new);
+		DISK_BGL_1_EXTREME = REGISTRY.register("disk_bgl_1_extreme", DiskBGL1ExtremeItem::new);
 	}
 
 	// Start of user code block custom items

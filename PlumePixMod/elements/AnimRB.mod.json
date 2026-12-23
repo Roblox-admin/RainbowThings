@@ -51,7 +51,8 @@
     "rarity": "EPIC",
     "immuneToFire": false,
     "creativeTabs": [
-      "CUSTOM:RainbowBlockMod"
+      "CUSTOM:RainbowBlockMod",
+      "CUSTOM:EmeraldBlocks"
     ],
     "destroyTool": "Not specified",
     "customDrop": "",
